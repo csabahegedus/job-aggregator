@@ -1,14 +1,16 @@
-# iOS contract digest — 2026-11-28 15:46
+# iOS contract digest — 2026-11-29 15:48
 
 50 matching posting(s) (mobile + contract/freelance):
 
 - **[Chemin: Audio Recording - Malay Speaker (Short-Term Project)](https://weworkremotely.com/remote-jobs/chemin-audio-recording-malay-speaker-short-term-project)** — WeWorkRemotely, Wed, 25 No
 - **[Lemon.io: Senior Vue Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-vue-developer-1)** — WeWorkRemotely, Wed, 21 Oc
+- **[Lemon.io: Senior Magento Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer)** — WeWorkRemotely, Wed, 11 No
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
 - **[Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8)** — WeWorkRemotely, Thu, 19 No
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer-1)** — WeWorkRemotely, Fri, 04 Se — Lemon.io is a marketplace connecting senior React Native developers with startups for remote contract work. Requires 4+ years software development experience with React Native (2-4+ years depending on role combination). Flexible schedule, async communication possible, direct client contact. Pay varies by experience level. (Depends on seniority level, skills and experience)
+- **[Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap ! @ iara.](https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663)** — Arbeitnow, 2026-11-28
 - **[Implementation Specialist @ Hawk](https://www.arbeitnow.com/jobs/companies/hawk/implementation-specialist-munich-114896)** — Arbeitnow, 2026-11-28
 - **[Implementation Specialist @ Hawk](https://www.arbeitnow.co.uk/jobs/companies/hawk/implementation-specialist-london-80427)** — Arbeitnow, 2026-11-28
 - **[Développeur Full-Stack (Node.js / React / Flutter) @ OHana Entreprise](https://www.arbeitnow.fr/jobs/companies/ohana-entreprise/developpeur-full-stack-nodejs-react-flutter-paris-474619)** — Arbeitnow, 2026-11-25
@@ -32,7 +34,6 @@
 - **[Senior React Full-stack Developer @ Lemon.io](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136)** — Remotive, 2026-11-10
 - **[Senior .NET Full-stack Developer @ Lemon.io](https://www.workingnomads.com/job/go/2011124/)** — Working Nomads, 2026-11-10
 - **[Technical Manager - Platform Services Mobile Foundations @ Wellhub](https://jobicy.com/jobs/160691-technical-manager-platform-services-mobile-foundations)** — Jobicy, 2026-11-09
-- **[Senior Business Analyst (m/w/d) - Mobile Apps & Digital Identity (Ref.Nr.: 48196) @ Wavestone Germany AG](https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-business-analyst-mobile-apps-digital-identity-refnr-48196-zurich-440803)** — Arbeitnow, 2026-11-09
 - **[[Hiring] Senior Developer & Pentester for White-Box Security Assessment & Code Review (TypeScript, Next.js, React Native](https://www.reddit.com/r/forhire/comments/1xr0gdt/hiring_senior_developer_pentester_for_whitebox/)** — r/forhire, 2026-11-08
 - **[Hebrew Multimedia Content Reviewer (Part time) @ Welo Global](https://jobicy.com/jobs/159638-hebrew-multimedia-content-reviewer-part-time)** — Jobicy, 2026-11-07
 - **[Senior iOS Software Engineer - Brazil @ Housecall Pro](https://jobicy.com/jobs/159323-senior-ios-software-engineer-brazil)** — Jobicy, 2026-11-06
@@ -51,4 +52,3 @@
 - **[Sendery ( https://sendery.co ) | iOS Engineer | Tokyo, Japan (no visa support, remote available) | Contract Sendery is a](https://news.ycombinator.com/item?id=50066343)** — HN (Ask HN: Who is hiring? (October 2026)), 2026-10-13
 - **[[Hiring] Certified Cybersecurity Freelancer / Penetration Tester for Web App Pentest & Compliance Attestation ($500 - $1](https://www.reddit.com/r/forhire/comments/1x1gmzx/hiring_certified_cybersecurity_freelancer/)** — r/forhire, 2026-10-09
 - **[[Hiring] Freelance Social Media Manager for iOS Travel Apps ($15–$35/hr)](https://www.reddit.com/r/forhire/comments/1x0bnle/hiring_freelance_social_media_manager_for_ios/)** — r/forhire, 2026-10-07
-- **[[HIRING] UGC creators — CPM model, make videos in one proven format [under 60 sec per video]](https://www.reddit.com/r/forhire/comments/1x00w6j/hiring_ugc_creators_cpm_model_make_videos_in_one/)** — r/forhire, 2026-10-07
