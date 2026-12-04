@@ -1,4 +1,4 @@
-# iOS contract digest — 2026-12-03 08:01
+# iOS contract digest — 2026-12-04 15:13
 
 50 matching posting(s) (mobile + contract/freelance):
 
@@ -10,6 +10,9 @@
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
 - **[Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8)** — WeWorkRemotely, Thu, 19 No
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer-1)** — WeWorkRemotely, Fri, 04 Se — Lemon.io is a marketplace connecting senior React Native developers with startups for remote contract work. Requires 4+ years software development experience with React Native (2-4+ years depending on role combination). Flexible schedule, async communication possible, direct client contact. Pay varies by experience level. (Depends on seniority level, skills and experience)
+- **[Data API Engineer @ Fanduel](https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-api-engineer-edinburgh-324496)** — Arbeitnow, 2026-12-04
+- **[Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d) @ BlitzSimple SA](https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868)** — Arbeitnow, 2026-12-03
+- **[Senior Blockchain Developer @ Lemon.io](https://www.workingnomads.com/job/go/2068767/)** — Working Nomads, 2026-12-03
 - **[Personalized Internet Assessor - German @ TELUS Digital](https://www.workingnomads.com/job/go/2065530/)** — Working Nomads, 2026-12-02
 - **[Personalized Internet Assessor - Spanish Speaker in US @ TELUS Digital](https://www.workingnomads.com/job/go/2065529/)** — Working Nomads, 2026-12-02
 - **[WorkWhile | Senior Software Engineers (Backend, Full Stack) | San Francisco, New York, Toronto | Hybrid | Full Time | $1](https://news.ycombinator.com/item?id=50724853)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-02
@@ -24,11 +27,9 @@
 - **[Content Reviewer - United States @ TELUS Digital](https://www.workingnomads.com/job/go/2034803/)** — Working Nomads, 2026-11-19
 - **[Senior Data Engineer @ Lemon.io](https://www.workingnomads.com/job/go/2032572/)** — Working Nomads, 2026-11-18
 - **[Software Developer (m/w/d) @ freedos IT GmbH](https://www.arbeitnow.com/jobs/companies/freedos-it-gmbh/software-developer-karlsruhe-482349)** — Arbeitnow, 2026-11-18
-- **[Staff iOS Engineer - BeReal @ BeReal](https://www.arbeitnow.fr/jobs/companies/bereal/staff-ios-engineer-bereal-paris-310384)** — Arbeitnow, 2026-11-18
 - **[[Hiring] Remote TikTok Scriptwriter for wellness apps, students welcome, hourly pay](https://www.reddit.com/r/forhire/comments/1xxms17/hiring_remote_tiktok_scriptwriter_for_wellness/)** — r/forhire, 2026-11-16
 - **[[hiring] Looking for 6 iPhone TestFlight Testers — Short Testing Assignments](https://www.reddit.com/r/forhire/comments/1xw36mw/hiring_looking_for_6_iphone_testflight_testers/)** — r/forhire, 2026-11-14
 - **[Italian Multimedia Content Reviewer @ Welo Global](https://jobicy.com/jobs/162113-italian-multimedia-content-reviewer)** — Jobicy, 2026-11-14
-- **[CMO Partner Manager - Contract Manufacturing (all genders) @ Sunday Natural](https://www.arbeitnow.com/jobs/companies/sunday-natural/cmo-partner-manager-contract-manufacturing-all-genders-berlin-324967)** — Arbeitnow, 2026-11-14
 - **[Freelance Software Tester | Remote in Italy @ Testlio](https://jobicy.com/jobs/161767-freelance-software-tester-remote-in-italy)** — Jobicy, 2026-11-13
 - **[Freelance Software Tester | Remote in Germany @ Testlio](https://jobicy.com/jobs/161756-freelance-software-tester-remote-in-germany)** — Jobicy, 2026-11-13
 - **[Freelance Software Tester | Remote in Belgium @ Testlio](https://jobicy.com/jobs/161742-freelance-software-tester-remote-in-belgium)** — Jobicy, 2026-11-13
@@ -49,6 +50,5 @@
 - **[[Hiring] Utility Operations Application Specialist (Contract)- Paramus, NJ](https://www.reddit.com/r/forhire/comments/1xjjv0p/hiring_utility_operations_application_specialist/)** — r/forhire, 2026-10-30
 - **[‎‎[FOR HIRE] Product Architect & Full Stack Dev | I design and build your SaaS from scratch ($20/hr or fixed)](https://www.reddit.com/r/forhire/comments/1xjja0k/for_hire_product_architect_full_stack_dev_i/)** — r/forhire, 2026-10-30
 - **[Senior Magento Developer @ Lemon.io](https://www.workingnomads.com/job/go/1981017/)** — Working Nomads, 2026-10-29
-- **[Senior Swift & SwiftUI Developer @ Lemon.io](https://www.workingnomads.com/job/go/1976189/)** — Working Nomads, 2026-10-27
 - **[Senior DevOps Engineer @ Lemon.io](https://remoteOK.com/remote-jobs/remote-senior-devops-engineer-lemon-io-1137557)** — RemoteOK, 2026-10-22
 - **[Irash Tech | Business Development Manager (Freelance, Commission-only) | REMOTE (Worldwide) | Contract Irash Tech is a s](https://news.ycombinator.com/item?id=50068986)** — HN (Ask HN: Who is hiring? (October 2026)), 2026-10-13
