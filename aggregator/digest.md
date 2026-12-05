@@ -1,15 +1,16 @@
-# iOS contract digest — 2026-12-04 15:13
+# iOS contract digest — 2026-12-05 15:53
 
 50 matching posting(s) (mobile + contract/freelance):
 
 - **[Chemin: Audio Recording - Malay Speaker (Short-Term Project)](https://weworkremotely.com/remote-jobs/chemin-audio-recording-malay-speaker-short-term-project)** — WeWorkRemotely, Wed, 25 No
+- **[Chemin: Audio Recording - Malay Speaker (Short-Term Project)](https://weworkremotely.com/remote-jobs/chemin-audio-recording-malay-speaker-short-term-project?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)** — WeWorkRemotely, Wed, 25 No
 - **[Lemon.io: Senior Vue Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-vue-developer-1)** — WeWorkRemotely, Wed, 21 Oc
 - **[Lemon.io: Senior Magento Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer)** — WeWorkRemotely, Wed, 11 No
+- **[Lemon.io: Senior Magento Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)** — WeWorkRemotely, Wed, 11 No
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
-- **[Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8)** — WeWorkRemotely, Thu, 19 No
-- **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer-1)** — WeWorkRemotely, Fri, 04 Se — Lemon.io is a marketplace connecting senior React Native developers with startups for remote contract work. Requires 4+ years software development experience with React Native (2-4+ years depending on role combination). Flexible schedule, async communication possible, direct client contact. Pay varies by experience level. (Depends on seniority level, skills and experience)
+- **[IT Engineer @ Stream](https://www.arbeitnow.nl/jobs/companies/stream/it-engineer-amsterdam-370255)** — Arbeitnow, 2026-12-04
 - **[Data API Engineer @ Fanduel](https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-api-engineer-edinburgh-324496)** — Arbeitnow, 2026-12-04
 - **[Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d) @ BlitzSimple SA](https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868)** — Arbeitnow, 2026-12-03
 - **[Senior Blockchain Developer @ Lemon.io](https://www.workingnomads.com/job/go/2068767/)** — Working Nomads, 2026-12-03
@@ -26,7 +27,6 @@
 - **[Content Reviewer - United States @ TELUS Digital](https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177)** — Remotive, 2026-11-19
 - **[Content Reviewer - United States @ TELUS Digital](https://www.workingnomads.com/job/go/2034803/)** — Working Nomads, 2026-11-19
 - **[Senior Data Engineer @ Lemon.io](https://www.workingnomads.com/job/go/2032572/)** — Working Nomads, 2026-11-18
-- **[Software Developer (m/w/d) @ freedos IT GmbH](https://www.arbeitnow.com/jobs/companies/freedos-it-gmbh/software-developer-karlsruhe-482349)** — Arbeitnow, 2026-11-18
 - **[[Hiring] Remote TikTok Scriptwriter for wellness apps, students welcome, hourly pay](https://www.reddit.com/r/forhire/comments/1xxms17/hiring_remote_tiktok_scriptwriter_for_wellness/)** — r/forhire, 2026-11-16
 - **[[hiring] Looking for 6 iPhone TestFlight Testers — Short Testing Assignments](https://www.reddit.com/r/forhire/comments/1xw36mw/hiring_looking_for_6_iphone_testflight_testers/)** — r/forhire, 2026-11-14
 - **[Italian Multimedia Content Reviewer @ Welo Global](https://jobicy.com/jobs/162113-italian-multimedia-content-reviewer)** — Jobicy, 2026-11-14
