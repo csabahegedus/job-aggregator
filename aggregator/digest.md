@@ -1,4 +1,4 @@
-# iOS contract digest — 2026-12-05 15:53
+# iOS contract digest — 2026-12-06 15:54
 
 50 matching posting(s) (mobile + contract/freelance):
 
@@ -10,6 +10,9 @@
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
+- **[Senior Strategic Finance Manager @ Duck Duck Go](https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-strategic-finance-manager-25778)** — Arbeitnow, 2026-12-06
+- **[Freelance Senior iOS Developer @ Beyond Sports](https://jobicy.com/jobs/167637-freelance-senior-ios-developer)** — Jobicy, 2026-12-06
+- **[Senior Freelance Product Designer @ Beyond Sports](https://jobicy.com/jobs/167631-senior-freelance-product-designer)** — Jobicy, 2026-12-06
 - **[IT Engineer @ Stream](https://www.arbeitnow.nl/jobs/companies/stream/it-engineer-amsterdam-370255)** — Arbeitnow, 2026-12-04
 - **[Data API Engineer @ Fanduel](https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-api-engineer-edinburgh-324496)** — Arbeitnow, 2026-12-04
 - **[Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d) @ BlitzSimple SA](https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868)** — Arbeitnow, 2026-12-03
@@ -23,7 +26,6 @@
 - **[Implementation Specialist @ Hawk](https://www.arbeitnow.com/jobs/companies/hawk/implementation-specialist-munich-114896)** — Arbeitnow, 2026-11-28
 - **[Implementation Specialist @ Hawk](https://www.arbeitnow.co.uk/jobs/companies/hawk/implementation-specialist-london-80427)** — Arbeitnow, 2026-11-28
 - **[Développeur Full-Stack (Node.js / React / Flutter) @ OHana Entreprise](https://www.arbeitnow.fr/jobs/companies/ohana-entreprise/developpeur-full-stack-nodejs-react-flutter-paris-474619)** — Arbeitnow, 2026-11-25
-- **[Platform QA Chapter Lead (all genders) @ JustPlay GmbH](https://www.arbeitnow.com/jobs/companies/justplay-gmbh/platform-qa-chapter-lead-all-genders-berlin-141151)** — Arbeitnow, 2026-11-20
 - **[Content Reviewer - United States @ TELUS Digital](https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177)** — Remotive, 2026-11-19
 - **[Content Reviewer - United States @ TELUS Digital](https://www.workingnomads.com/job/go/2034803/)** — Working Nomads, 2026-11-19
 - **[Senior Data Engineer @ Lemon.io](https://www.workingnomads.com/job/go/2032572/)** — Working Nomads, 2026-11-18
@@ -41,8 +43,6 @@
 - **[Senior .NET Full-stack Developer @ Lemon.io](https://www.workingnomads.com/job/go/2011124/)** — Working Nomads, 2026-11-10
 - **[Technical Manager - Platform Services Mobile Foundations @ Wellhub](https://jobicy.com/jobs/160691-technical-manager-platform-services-mobile-foundations)** — Jobicy, 2026-11-09
 - **[[Hiring] Senior Developer & Pentester for White-Box Security Assessment & Code Review (TypeScript, Next.js, React Native](https://www.reddit.com/r/forhire/comments/1xr0gdt/hiring_senior_developer_pentester_for_whitebox/)** — r/forhire, 2026-11-08
-- **[Hebrew Multimedia Content Reviewer (Part time) @ Welo Global](https://jobicy.com/jobs/159638-hebrew-multimedia-content-reviewer-part-time)** — Jobicy, 2026-11-07
-- **[Senior iOS Software Engineer - Brazil @ Housecall Pro](https://jobicy.com/jobs/159323-senior-ios-software-engineer-brazil)** — Jobicy, 2026-11-06
 - **[Senior Vue Developer @ Lemon.io](https://remoteOK.com/remote-jobs/remote-senior-vue-developer-lemon-io-1137688)** — RemoteOK, 2026-11-05
 - **[Content Reviewer - United States @ TELUS Digital](https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166)** — Remotive, 2026-11-04
 - **[Location: Andalucía, Spain (CET)](https://news.ycombinator.com/item?id=50353980)** — HN (Ask HN: Who is hiring? (November 2026)), 2026-11-03
