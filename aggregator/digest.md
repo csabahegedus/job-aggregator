@@ -1,4 +1,4 @@
-# iOS contract digest — 2026-12-06 15:54
+# iOS contract digest — 2026-12-07 20:03
 
 50 matching posting(s) (mobile + contract/freelance):
 
@@ -10,6 +10,7 @@
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
+- **[Lifecycle Marketing QA @ Winona](https://jobicy.com/jobs/167793-lifecycle-marketing-qa)** — Jobicy, 2026-12-07
 - **[Senior Strategic Finance Manager @ Duck Duck Go](https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-strategic-finance-manager-25778)** — Arbeitnow, 2026-12-06
 - **[Freelance Senior iOS Developer @ Beyond Sports](https://jobicy.com/jobs/167637-freelance-senior-ios-developer)** — Jobicy, 2026-12-06
 - **[Senior Freelance Product Designer @ Beyond Sports](https://jobicy.com/jobs/167631-senior-freelance-product-designer)** — Jobicy, 2026-12-06
@@ -41,7 +42,6 @@
 - **[Senior UI & UX Designer @ Lemon.io](https://www.workingnomads.com/job/go/2014034/)** — Working Nomads, 2026-11-11
 - **[Senior React Full-stack Developer @ Lemon.io](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136)** — Remotive, 2026-11-10
 - **[Senior .NET Full-stack Developer @ Lemon.io](https://www.workingnomads.com/job/go/2011124/)** — Working Nomads, 2026-11-10
-- **[Technical Manager - Platform Services Mobile Foundations @ Wellhub](https://jobicy.com/jobs/160691-technical-manager-platform-services-mobile-foundations)** — Jobicy, 2026-11-09
 - **[[Hiring] Senior Developer & Pentester for White-Box Security Assessment & Code Review (TypeScript, Next.js, React Native](https://www.reddit.com/r/forhire/comments/1xr0gdt/hiring_senior_developer_pentester_for_whitebox/)** — r/forhire, 2026-11-08
 - **[Senior Vue Developer @ Lemon.io](https://remoteOK.com/remote-jobs/remote-senior-vue-developer-lemon-io-1137688)** — RemoteOK, 2026-11-05
 - **[Content Reviewer - United States @ TELUS Digital](https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166)** — Remotive, 2026-11-04
