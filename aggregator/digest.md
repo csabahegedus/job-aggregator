@@ -1,4 +1,4 @@
-# iOS contract digest — 2026-12-09 21:31
+# iOS contract digest — 2026-12-10 23:19
 
 50 matching posting(s) (mobile + contract/freelance):
 
@@ -10,6 +10,11 @@
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
+- **[Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE](https://news.ycombinator.com/item?id=50841946)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-10
+- **[Location: Abuja, Nigeria (UTC+1)](https://news.ycombinator.com/item?id=50835252)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-10
+- **[Senior Vue Developer @ lemon.io](https://www.workingnomads.com/job/go/2087212/)** — Working Nomads, 2026-12-10
+- **[Personalized Internet Assessor - Spanish Speaker in US @ TELUS Digital](https://www.workingnomads.com/job/go/2086785/)** — Working Nomads, 2026-12-10
+- **[Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-10
 - **[Freelance German-Speaking Usability Test Moderator @ Global App Testing](https://www.arbeitnow.com/jobs/companies/global-app-testing/freelance-german-speaking-usability-test-moderator-berlin-235273)** — Arbeitnow, 2026-12-08
 - **[Mobile Developer (Candidates Based in the Netherlands Only) @ Wypoon](https://www.arbeitnow.nl/jobs/companies/wypoon/mobile-developer-candidates-based-in-the-netherlands-only-amsterdam-369073)** — Arbeitnow, 2026-12-08
 - **[Lifecycle Marketing QA @ Winona](https://jobicy.com/jobs/167793-lifecycle-marketing-qa)** — Jobicy, 2026-12-07
@@ -41,14 +46,9 @@
 - **[Senior Data Engineer @ Lemon.io](https://remotive.com/remote-jobs/data/senior-data-engineer-2091137)** — Remotive, 2026-11-11
 - **[Senior UI & UX Designer @ Lemon.io](https://www.workingnomads.com/job/go/2014034/)** — Working Nomads, 2026-11-11
 - **[Senior React Full-stack Developer @ Lemon.io](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136)** — Remotive, 2026-11-10
-- **[Senior .NET Full-stack Developer @ Lemon.io](https://www.workingnomads.com/job/go/2011124/)** — Working Nomads, 2026-11-10
 - **[[Hiring] Senior Developer & Pentester for White-Box Security Assessment & Code Review (TypeScript, Next.js, React Native](https://www.reddit.com/r/forhire/comments/1xr0gdt/hiring_senior_developer_pentester_for_whitebox/)** — r/forhire, 2026-11-08
 - **[Senior Vue Developer @ Lemon.io](https://remoteOK.com/remote-jobs/remote-senior-vue-developer-lemon-io-1137688)** — RemoteOK, 2026-11-05
 - **[Content Reviewer - United States @ TELUS Digital](https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166)** — Remotive, 2026-11-04
 - **[Location: Andalucía, Spain (CET)](https://news.ycombinator.com/item?id=50353980)** — HN (Ask HN: Who is hiring? (November 2026)), 2026-11-03
 - **[Sendery ( https://sendery.co ) | iOS Engineer | Tokyo, Japan (no visa support, US/Canada remote available) | Contract Se](https://news.ycombinator.com/item?id=50345770)** — HN (Ask HN: Who is hiring? (November 2026)), 2026-11-02
 - **[[Hiring] Utility Operations Application Specialist (Contract)- Paramus, NJ](https://www.reddit.com/r/forhire/comments/1xjjv0p/hiring_utility_operations_application_specialist/)** — r/forhire, 2026-10-30
-- **[‎‎[FOR HIRE] Product Architect & Full Stack Dev | I design and build your SaaS from scratch ($20/hr or fixed)](https://www.reddit.com/r/forhire/comments/1xjja0k/for_hire_product_architect_full_stack_dev_i/)** — r/forhire, 2026-10-30
-- **[Senior Magento Developer @ Lemon.io](https://www.workingnomads.com/job/go/1981017/)** — Working Nomads, 2026-10-29
-- **[Senior DevOps Engineer @ Lemon.io](https://remoteOK.com/remote-jobs/remote-senior-devops-engineer-lemon-io-1137557)** — RemoteOK, 2026-10-22
-- **[Irash Tech | Business Development Manager (Freelance, Commission-only) | REMOTE (Worldwide) | Contract Irash Tech is a s](https://news.ycombinator.com/item?id=50068986)** — HN (Ask HN: Who is hiring? (October 2026)), 2026-10-13
