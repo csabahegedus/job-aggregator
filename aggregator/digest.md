@@ -1,4 +1,4 @@
-# iOS contract digest — 2026-12-17 13:39
+# iOS contract digest — 2026-12-18 13:12
 
 50 matching posting(s) (mobile + contract/freelance):
 
@@ -10,6 +10,8 @@
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
+- **[Freelance Android Engineer (f/m/d) @ Bliro](https://www.arbeitnow.com/jobs/companies/bliro/freelance-android-engineer-munich-52443)** — Arbeitnow, 2026-12-18
+- **[Développeur Node.js / Full Stack H/F @ MOBIAPPS](https://www.arbeitnow.fr/jobs/companies/mobiapps/developpeur-nodejs-full-stack-h-f-nantes-263521)** — Arbeitnow, 2026-12-18
 - **[Senior Magento Developer @ lemon.io](https://www.workingnomads.com/job/go/2097825/)** — Working Nomads, 2026-12-14
 - **[Fachperson IKT 80 - 100 % @ two.jobs](https://www.arbeitnow.ch/jobs/companies/twojobs/fachperson-ikt-80-100-biberist-98529)** — Arbeitnow, 2026-12-14
 - **[Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE](https://news.ycombinator.com/item?id=50841946)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-10
@@ -25,14 +27,12 @@
 - **[Senior Freelance Product Designer @ Beyond Sports](https://jobicy.com/jobs/167631-senior-freelance-product-designer)** — Jobicy, 2026-12-06
 - **[IT Engineer @ Stream](https://www.arbeitnow.nl/jobs/companies/stream/it-engineer-amsterdam-370255)** — Arbeitnow, 2026-12-04
 - **[Data API Engineer @ Fanduel](https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-api-engineer-edinburgh-324496)** — Arbeitnow, 2026-12-04
-- **[Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d) @ BlitzSimple SA](https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868)** — Arbeitnow, 2026-12-03
 - **[Senior Blockchain Developer @ Lemon.io](https://www.workingnomads.com/job/go/2068767/)** — Working Nomads, 2026-12-03
 - **[Personalized Internet Assessor - German @ TELUS Digital](https://www.workingnomads.com/job/go/2065530/)** — Working Nomads, 2026-12-02
 - **[Personalized Internet Assessor - Spanish Speaker in US @ TELUS Digital](https://www.workingnomads.com/job/go/2065529/)** — Working Nomads, 2026-12-02
 - **[WorkWhile | Senior Software Engineers (Backend, Full Stack) | San Francisco, New York, Toronto | Hybrid | Full Time | $1](https://news.ycombinator.com/item?id=50724853)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-02
 - **[Location: Gwalior, India](https://news.ycombinator.com/item?id=50723353)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-02
 - **[Location: Moline, IL Remote: Yes Willing to relocate: No Technologies: Agents, RAG, Knowledge Graphs, LLMs, TypeScript, ](https://news.ycombinator.com/item?id=50717524)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-01
-- **[Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap ! @ iara.](https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663)** — Arbeitnow, 2026-11-28
 - **[Content Reviewer - United States @ TELUS Digital](https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177)** — Remotive, 2026-11-19
 - **[Content Reviewer - United States @ TELUS Digital](https://www.workingnomads.com/job/go/2034803/)** — Working Nomads, 2026-11-19
 - **[Senior Data Engineer @ Lemon.io](https://www.workingnomads.com/job/go/2032572/)** — Working Nomads, 2026-11-18
