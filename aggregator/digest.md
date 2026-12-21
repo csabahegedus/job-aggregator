@@ -1,4 +1,4 @@
-# iOS contract digest — 2026-12-20 12:46
+# iOS contract digest — 2026-12-21 15:58
 
 50 matching posting(s) (mobile + contract/freelance):
 
@@ -10,6 +10,7 @@
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
+- **[IT Administrator @ Stream](https://www.arbeitnow.nl/jobs/companies/stream/it-administrator-amsterdam-95439)** — Arbeitnow, 2026-12-21
 - **[Freelance Senior Mobile Engineer (Monetization) - BeReal @ BeReal](https://www.arbeitnow.fr/jobs/companies/bereal/freelance-senior-mobile-engineer-monetization-bereal-paris-317384)** — Arbeitnow, 2026-12-19
 - **[Technical Manager - Platform Services Mobile Foundations @ Wellhub](https://jobicy.com/jobs/170033-technical-manager-platform-services-mobile-foundations-2)** — Jobicy, 2026-12-19
 - **[Senior iOS Software Engineer - Brazil @ Housecall Pro](https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2)** — Jobicy, 2026-12-19
@@ -29,7 +30,6 @@
 - **[Senior Strategic Finance Manager @ Duck Duck Go](https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-strategic-finance-manager-25778)** — Arbeitnow, 2026-12-06
 - **[Freelance Senior iOS Developer @ Beyond Sports](https://jobicy.com/jobs/167637-freelance-senior-ios-developer)** — Jobicy, 2026-12-06
 - **[Senior Freelance Product Designer @ Beyond Sports](https://jobicy.com/jobs/167631-senior-freelance-product-designer)** — Jobicy, 2026-12-06
-- **[IT Engineer @ Stream](https://www.arbeitnow.nl/jobs/companies/stream/it-engineer-amsterdam-370255)** — Arbeitnow, 2026-12-04
 - **[Senior Blockchain Developer @ Lemon.io](https://www.workingnomads.com/job/go/2068767/)** — Working Nomads, 2026-12-03
 - **[Personalized Internet Assessor - German @ TELUS Digital](https://www.workingnomads.com/job/go/2065530/)** — Working Nomads, 2026-12-02
 - **[Personalized Internet Assessor - Spanish Speaker in US @ TELUS Digital](https://www.workingnomads.com/job/go/2065529/)** — Working Nomads, 2026-12-02
