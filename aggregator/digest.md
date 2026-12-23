@@ -1,4 +1,4 @@
-# iOS contract digest — 2026-12-22 14:30
+# iOS contract digest — 2026-12-23 14:13
 
 50 matching posting(s) (mobile + contract/freelance):
 
@@ -10,6 +10,8 @@
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
+- **[Test Engineer Planung und Disposition @ QuBit Consulting & Solutions AG](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/test-engineer-planung-und-disposition-bern-384952)** — Arbeitnow, 2026-12-23
+- **[Senior Mobile QA Engineer @ Waracle](https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-mobile-qa-engineer-edinburgh-354079)** — Arbeitnow, 2026-12-23
 - **[IT Administrator @ Stream](https://www.arbeitnow.nl/jobs/companies/stream/it-administrator-amsterdam-95439)** — Arbeitnow, 2026-12-21
 - **[Freelance Senior Mobile Engineer (Monetization) - BeReal @ BeReal](https://www.arbeitnow.fr/jobs/companies/bereal/freelance-senior-mobile-engineer-monetization-bereal-paris-317384)** — Arbeitnow, 2026-12-19
 - **[Technical Manager - Platform Services Mobile Foundations @ Wellhub](https://jobicy.com/jobs/170033-technical-manager-platform-services-mobile-foundations-2)** — Jobicy, 2026-12-19
@@ -25,9 +27,7 @@
 - **[Personalized Internet Assessor - Spanish Speaker in US @ TELUS Digital](https://www.workingnomads.com/job/go/2086785/)** — Working Nomads, 2026-12-10
 - **[Location: New Delhi, India](https://news.ycombinator.com/item?id=50833268)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-10
 - **[Freelance German-Speaking Usability Test Moderator @ Global App Testing](https://www.arbeitnow.com/jobs/companies/global-app-testing/freelance-german-speaking-usability-test-moderator-berlin-235273)** — Arbeitnow, 2026-12-08
-- **[Mobile Developer (Candidates Based in the Netherlands Only) @ Wypoon](https://www.arbeitnow.nl/jobs/companies/wypoon/mobile-developer-candidates-based-in-the-netherlands-only-amsterdam-369073)** — Arbeitnow, 2026-12-08
 - **[Lifecycle Marketing QA @ Winona](https://jobicy.com/jobs/167793-lifecycle-marketing-qa)** — Jobicy, 2026-12-07
-- **[Senior Strategic Finance Manager @ Duck Duck Go](https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-strategic-finance-manager-25778)** — Arbeitnow, 2026-12-06
 - **[Freelance Senior iOS Developer @ Beyond Sports](https://jobicy.com/jobs/167637-freelance-senior-ios-developer)** — Jobicy, 2026-12-06
 - **[Senior Freelance Product Designer @ Beyond Sports](https://jobicy.com/jobs/167631-senior-freelance-product-designer)** — Jobicy, 2026-12-06
 - **[Senior Blockchain Developer @ Lemon.io](https://www.workingnomads.com/job/go/2068767/)** — Working Nomads, 2026-12-03
