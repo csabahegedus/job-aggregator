@@ -1,4 +1,4 @@
-# iOS contract digest — 2026-12-25 14:11
+# iOS contract digest — 2026-12-26 13:37
 
 50 matching posting(s) (mobile + contract/freelance):
 
@@ -10,6 +10,7 @@
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
+- **[Staff Native Apps Engineer @ FloSports, Inc.](https://jobicy.com/jobs/171717-staff-native-apps-engineer)** — Jobicy, 2026-12-26
 - **[Mobile Penetration Tester - Contract (Inside IR35) @ Waracle](https://www.arbeitnow.co.uk/jobs/companies/waracle/mobile-penetration-tester-contract-inside-ir35-london-107191)** — Arbeitnow, 2026-12-25
 - **[Senior Producer @ Rocket Money](https://jobicy.com/jobs/171307-senior-producer-2)** — Jobicy, 2026-12-24
 - **[Senior Business Consultant Payments (m/w/d) @ Objectway](https://www.arbeitnow.com/jobs/companies/objectway/senior-business-consultant-payments-ebersberg-266123)** — Arbeitnow, 2026-12-24
@@ -43,7 +44,6 @@
 - **[[Hiring] Remote TikTok Scriptwriter for wellness apps, students welcome, hourly pay](https://www.reddit.com/r/forhire/comments/1xxms17/hiring_remote_tiktok_scriptwriter_for_wellness/)** — r/forhire, 2026-11-16
 - **[[hiring] Looking for 6 iPhone TestFlight Testers — Short Testing Assignments](https://www.reddit.com/r/forhire/comments/1xw36mw/hiring_looking_for_6_iphone_testflight_testers/)** — r/forhire, 2026-11-14
 - **[Italian Multimedia Content Reviewer @ Welo Global](https://jobicy.com/jobs/162113-italian-multimedia-content-reviewer)** — Jobicy, 2026-11-14
-- **[Freelance Software Tester | Remote in Italy @ Testlio](https://jobicy.com/jobs/161767-freelance-software-tester-remote-in-italy)** — Jobicy, 2026-11-13
 - **[[HIRING] 6 programming and evaluation roles: General Engineer / Jupyter / Firebase & more](https://www.reddit.com/r/jobbit/comments/1xuafqo/hiring_6_programming_and_evaluation_roles_general/)** — r/jobbit, 2026-11-12
 - **[Senior Data Engineer @ Lemon.io](https://remotive.com/remote-jobs/data/senior-data-engineer-2091137)** — Remotive, 2026-11-11
 - **[Senior React Full-stack Developer @ Lemon.io](https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136)** — Remotive, 2026-11-10
