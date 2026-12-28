@@ -1,4 +1,4 @@
-# iOS contract digest — 2026-12-27 13:50
+# iOS contract digest — 2026-12-28 17:06
 
 50 matching posting(s) (mobile + contract/freelance):
 
@@ -10,6 +10,7 @@
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
+- **[Senior Business Engineer (m/w/d) - Avaloq / Market Operations (Ref.Nr.: 48677) @ Wavestone Germany AG](https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-business-engineer-avaloq-market-operations-refnr-48677-zurich-389960)** — Arbeitnow, 2026-12-28
 - **[Staff Native Apps Engineer @ FloSports, Inc.](https://jobicy.com/jobs/171717-staff-native-apps-engineer)** — Jobicy, 2026-12-26
 - **[Mobile Penetration Tester - Contract (Inside IR35) @ Waracle](https://www.arbeitnow.co.uk/jobs/companies/waracle/mobile-penetration-tester-contract-inside-ir35-london-107191)** — Arbeitnow, 2026-12-25
 - **[Senior Producer @ Rocket Money](https://jobicy.com/jobs/171307-senior-producer-2)** — Jobicy, 2026-12-24
@@ -22,7 +23,6 @@
 - **[Technical Manager - Platform Services Mobile Foundations @ Wellhub](https://jobicy.com/jobs/170033-technical-manager-platform-services-mobile-foundations-2)** — Jobicy, 2026-12-19
 - **[Senior iOS Software Engineer - Brazil @ Housecall Pro](https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2)** — Jobicy, 2026-12-19
 - **[Developer Relations Manager - WDK @ Tether Operations Limited](https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233)** — RemoteOK, 2026-12-18
-- **[Freelance Android Engineer (f/m/d) @ Bliro](https://www.arbeitnow.com/jobs/companies/bliro/freelance-android-engineer-munich-52443)** — Arbeitnow, 2026-12-18
 - **[Senior Magento Developer @ lemon.io](https://www.workingnomads.com/job/go/2097825/)** — Working Nomads, 2026-12-14
 - **[Taskdesk | Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time) | REMOTE](https://news.ycombinator.com/item?id=50841946)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-10
 - **[Location: Abuja, Nigeria (UTC+1)](https://news.ycombinator.com/item?id=50835252)** — HN (Ask HN: Who is hiring? (December 2026)), 2026-12-10
