@@ -1,4 +1,4 @@
-# iOS contract digest — 2026-12-30 14:39
+# iOS contract digest — 2026-12-31 14:50
 
 50 matching posting(s) (mobile + contract/freelance):
 
@@ -10,6 +10,9 @@
 - **[Khibraty: Lead Full-stack Developer (Full-Time Remote Contractor)](https://weworkremotely.com/remote-jobs/khibraty-lead-full-stack-developer-full-time-remote-contractor)** — WeWorkRemotely, Tue, 30 Ju — Lead Full-Stack Developer role for a React Native/Expo mobile app with Firebase backend. Full-time remote contractor position based in Jordan. Requires architectural leadership, full-stack development across mobile/backend/web, and close collaboration with founders. Not native iOS focused (React Native instead).
 - **[Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes)](https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes)** — WeWorkRemotely, Thu, 29 Oc
 - **[Lemon.io: Senior React Native Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-native-developer)** — WeWorkRemotely, Thu, 25 Ju — Lemon.io is a marketplace connecting senior React Native developers with remote contract/freelance opportunities at US and European startups. Requires 4+ years software development experience with specific React Native, React, and/or Node.js requirements depending on role. Offers flexible scheduling, async communication options, direct client communication, and no micromanagement. (Varies by seniority level, skills and experience)
+- **[Tech Director - Mobile (f/m/d) @ adjoe](https://www.arbeitnow.com/jobs/companies/adjoe/tech-director-mobile-hamburg-83316)** — Arbeitnow, 2026-12-31
+- **[(Senior) Android Developer (m/f/d) @ Jobgether](https://www.arbeitnow.com/jobs/companies/jobgether/senior-android-developer-germany-232179)** — Arbeitnow, 2026-12-31
+- **[Platform Quality Engineer (all genders) @ JustPlay GmbH](https://www.arbeitnow.com/jobs/companies/justplay-gmbh/platform-quality-engineer-all-genders-berlin-87899)** — Arbeitnow, 2026-12-31
 - **[Senior Business Engineer (m/w/d) - Avaloq / Market Operations (Ref.Nr.: 48677) @ Wavestone Germany AG](https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-business-engineer-avaloq-market-operations-refnr-48677-zurich-389960)** — Arbeitnow, 2026-12-28
 - **[Staff Native Apps Engineer @ FloSports, Inc.](https://jobicy.com/jobs/171717-staff-native-apps-engineer)** — Jobicy, 2026-12-26
 - **[Mobile Penetration Tester - Contract (Inside IR35) @ Waracle](https://www.arbeitnow.co.uk/jobs/companies/waracle/mobile-penetration-tester-contract-inside-ir35-london-107191)** — Arbeitnow, 2026-12-25
@@ -17,9 +20,6 @@
 - **[Senior Business Consultant Payments (m/w/d) @ Objectway](https://www.arbeitnow.com/jobs/companies/objectway/senior-business-consultant-payments-ebersberg-266123)** — Arbeitnow, 2026-12-24
 - **[Senior Business Engineer (m/w/d) - Avaloq / Market Operations (Ref.Nr.: 48672) @ Wavestone Germany AG](https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-business-engineer-avaloq-market-operations-refnr-48672-zurich-154875)** — Arbeitnow, 2026-12-23
 - **[Test Engineer Planung und Disposition @ QuBit Consulting & Solutions AG](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/test-engineer-planung-und-disposition-bern-384952)** — Arbeitnow, 2026-12-23
-- **[Senior Mobile QA Engineer @ Waracle](https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-mobile-qa-engineer-edinburgh-354079)** — Arbeitnow, 2026-12-23
-- **[IT Administrator @ Stream](https://www.arbeitnow.nl/jobs/companies/stream/it-administrator-amsterdam-95439)** — Arbeitnow, 2026-12-21
-- **[Freelance Senior Mobile Engineer (Monetization) - BeReal @ BeReal](https://www.arbeitnow.fr/jobs/companies/bereal/freelance-senior-mobile-engineer-monetization-bereal-paris-317384)** — Arbeitnow, 2026-12-19
 - **[Technical Manager - Platform Services Mobile Foundations @ Wellhub](https://jobicy.com/jobs/170033-technical-manager-platform-services-mobile-foundations-2)** — Jobicy, 2026-12-19
 - **[Senior iOS Software Engineer - Brazil @ Housecall Pro](https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2)** — Jobicy, 2026-12-19
 - **[Developer Relations Manager - WDK @ Tether Operations Limited](https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233)** — RemoteOK, 2026-12-18
